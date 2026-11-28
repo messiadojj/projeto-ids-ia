@@ -99,6 +99,11 @@ análise de erros. Não depende dos arquivos em `models/`.
 
 No Colab: **Runtime → Run all**. Tempo aproximado: 1–2 minutos.
 
+> **Versões:** as saídas salvas no repositório foram geradas com Python 3.14.4
+> e scikit-learn 1.9.1. No Colab (Python 3.13.18, scikit-learn 1.6.1), o Random
+> Forest varia alguns décimos (acurácia 88,26% → 88,36%; FPR 0,95% → 0,57%);
+> a Regressão Logística permanece idêntica. A conclusão não muda.
+
 ---
 
 ## 4. Estrutura do projeto
