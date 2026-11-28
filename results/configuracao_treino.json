@@ -1,0 +1,47 @@
+{
+  "base": "cybersecurity_intrusion_data.csv",
+  "linhas": 9537,
+  "colunas_usadas": [
+    "network_packet_size",
+    "login_attempts",
+    "session_duration",
+    "ip_reputation_score",
+    "failed_logins",
+    "unusual_time_access",
+    "protocol_type",
+    "encryption_used",
+    "browser_type"
+  ],
+  "coluna_removida": "session_id",
+  "variavel_alvo": "attack_detected",
+  "divisao": {
+    "treino": 0.8,
+    "teste": 0.2,
+    "estratificada": true
+  },
+  "semente": 42,
+  "limiar_de_decisao": 0.5,
+  "tratamento_ausentes": {
+    "numericas": "mediana (dentro do pipeline)",
+    "categoricas": "moda (dentro do pipeline)",
+    "encryption_used": "categoria explicita 'Desconhecido'"
+  },
+  "hiperparametros": {
+    "logistic_regression": {
+      "max_iter": 1000,
+      "class_weight": "balanced"
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  "versoes": {
+    "python": "3.14.4",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

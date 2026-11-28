@@ -1,0 +1,23 @@
+# Ambiente virtual (cada maquina cria o seu, nunca vai para o Git)
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Modelos treinados: grandes (o Random Forest tem ~48 MB) e reproduziveis
+models/*.joblib
+
+# Particao de teste e previsoes: geradas localmente por cada integrante
+results/test_data.csv
+results/predicoes_*.csv
+
+# Configuracoes locais do editor
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

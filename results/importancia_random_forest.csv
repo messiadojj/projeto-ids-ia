@@ -1,0 +1,11 @@
+variavel,importancia
+num__failed_logins,0.27367992894659054
+num__ip_reputation_score,0.22286627175048535
+num__login_attempts,0.2163157186073561
+num__session_duration,0.10624846659504113
+num__network_packet_size,0.09710569723284965
+cat__browser_type_Unknown,0.024613653110786934
+num__unusual_time_access,0.009042153520515786
+cat__browser_type_Chrome,0.005984537961836105
+cat__protocol_type_TCP,0.00582381057617705
+cat__protocol_type_UDP,0.005714415336471438

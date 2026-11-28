@@ -1,0 +1,24 @@
+ANALISE DE ERROS - modelo random_forest
+=======================================================
+Sessoes normais: 1055
+Ataques reais:   853
+
+Verdadeiros negativos (TN): 1045
+Falsos positivos (FP):      10  (0.95% dos normais)
+Falsos negativos (FN):      214  (25.09% dos ataques)
+Verdadeiros positivos (TP): 639
+
+Deteccao por grupo:
+                                grupo  quantidade  detectados_como_ataque  taxa_deteccao
+     Ataques obvios (caem nas regras)         496                     496         1.0000
+Ataques disfarcados (fora das regras)         357                     143         0.4006
+                      Sessoes normais        1055                      10         0.0095
+
+Leitura:
+  - Ataques que seguem as regras da base (failed_logins>=3,
+    login_attempts>=7 ou ip_reputation_score>0,74) sao detectados
+    praticamente em 100% dos casos.
+  - Os falsos negativos se concentram nos ataques 'disfarcados',
+    que nao apresentam sinal estatistico nos atributos disponiveis.
+  - Isso indica um limite do dataset sintetico, e nao uma falha
+    do algoritmo: os atributos nao permitem separar esses casos.

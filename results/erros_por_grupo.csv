@@ -1,0 +1,4 @@
+grupo,quantidade,detectados_como_ataque,taxa_deteccao
+Ataques obvios (caem nas regras),496,496,1.0
+Ataques disfarcados (fora das regras),357,143,0.4006
+Sessoes normais,1055,10,0.0095
