@@ -9,6 +9,11 @@ O modelo aprende com uma tabela histórica (CSV) e tenta prever se uma sessão
 é normal ou ataque. **Não é um antivírus e não captura tráfego em tempo real** —
 é um estudo offline, usando dados sintéticos do Kaggle.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/messiadojj/projeto-ids-ia/blob/main/notebook.ipynb)
+
+> **Notebook executável:** `notebook.ipynb` — abre no Colab e roda o projeto
+> inteiro com **Runtime → Run all** em 1–2 minutos, sem baixar nada.
+
 ---
 
 ## 1. O que é necessário
@@ -84,6 +89,16 @@ $env:IDS_SHOW = "1"
 python src/analise_dados.py
 ```
 
+### 3.1 Notebook no Google Colab
+
+O `notebook.ipynb` é a versão executável do projeto: lê a base direto deste
+repositório, treina os dois modelos e mostra métricas, matrizes de confusão e
+análise de erros. Não depende dos arquivos em `models/`.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/messiadojj/projeto-ids-ia/blob/main/notebook.ipynb)
+
+No Colab: **Runtime → Run all**. Tempo aproximado: 1–2 minutos.
+
 ---
 
 ## 4. Estrutura do projeto
@@ -100,6 +115,7 @@ projeto_ids/
 ├── models/                                # modelos treinados (.joblib)
 ├── results/                               # métricas, gráficos e previsões
 ├── main.py                                # roda as 4 etapas em ordem
+├── notebook.ipynb                         # versão executável no Colab
 ├── requirements.txt
 ├── .gitignore
 └── README.md
